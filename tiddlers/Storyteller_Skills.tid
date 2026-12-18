@@ -21,7 +21,7 @@ Roll the Skill that matches what the character is actually doing. If several Ski
 
 - **Integrity:** Hold to a commitment under temptation, coercion, or social pressure. Use it when the question is whether you stand by your choice, not whether you can make others agree.
 - **Performance:** Move, entertain, or misdirect an audience through a deliberate performance. Use Charm for a direct personal appeal instead of a show.
-- **Charm:** Build rapport or persuade a particular person through conversation. Savoir Faire helps you make the approach without a social misstep; Charm helps you win them over.
+- **Charm:** Make a social attack: use persuasion to change what someone is willing to believe, agree to, or do. Savoir Faire can get you an audience, but Charm is what you roll to persuade.
 - **Resilience:** Endure pain, exhaustion, deprivation, or environmental stress. Integrity keeps you from giving in; Resilience keeps you going.
 - **Survival:** Find shelter, water, routes, and signs of danger outside settled infrastructure. It can reveal a safe route; Athletics gets you across a gap.
 
@@ -31,13 +31,13 @@ Roll the Skill that matches what the character is actually doing. If several Ski
 - **Science:** Explain, measure, and test the natural or technological world. Use it to design an experiment or identify a phenomenon, not to install the solution.
 - **Investigation:** Locate evidence, reconstruct events, and test competing explanations. Sensitivity tells you something is off; Investigation works out what happened.
 - **Medicine:** Diagnose and treat a living patient, stabilize injuries, or manage recovery. Engineering applies to a mechanical repair; a being with both kinds of injury may need both.
-- **Deep Mysteries:** Recognize or interpret esoteric doctrines, symbols, rites, artifacts, and unusual Force phenomena. Knowing what a rite means does not grant the power to perform it.
+- **Deep Mysteries:** Know and interpret occult lore, esoteric doctrines, rituals, symbols, artifacts, and unusual Force phenomena. Sensitivity notices the evidence; Deep Mysteries tells you what the occult evidence means. Knowing a rite doesn’t grant the power to perform it.
 
 ## Movement and subterfuge
 
 - **Athletics:** Run, climb, swim, jump, balance, or move under pressure. Use it to get clear of danger when you can physically move, not to parry a strike.
-- **Sensitivity:** Notice immediate cues and subtle changes in your surroundings: a hidden observer, a shift in someone’s tone, or a danger you can perceive. Everyone can use it; supernatural perception requires Force access and the appropriate Trick.
-- **Streetwise:** Navigate informal networks, black markets, and local street norms. Use it to find a fence or read a neighborhood’s unwritten rules, not to win a specific contact’s trust.
+- **Sensitivity:** Use for all sensory rolls: spotting, hearing, smelling, touching, tasting, or otherwise perceiving a cue. Everyone can use it. A Force Trick can grant access to a supernatural sense; use Sensitivity when that sense calls for a sensory roll. Investigation reconstructs what happened from the clues you noticed.
+- **Streetwise:** Navigate the criminal underworld. Know which crews operate where, who controls a racket, and how to find a fence or hire illicit help. Use Charm if the contact needs persuading once you’ve found them.
 - **Legerdemain:** Conceal or manipulate small objects unnoticed: palming, lifting, switching, and physical sleight of hand. Stealth hides the actor; Legerdemain hides the act.
 - **Stealth:** Move or remain unnoticed by avoiding detection. It doesn’t replace Legerdemain when the person is visible but the hand movement must go unnoticed.
 
@@ -47,7 +47,7 @@ Roll the Skill that matches what the character is actually doing. If several Ski
 - **Linguistics:** Interpret, learn, or translate languages and unfamiliar registers. Understanding what was said is not the same as understanding why it was inappropriate.
 - **Pilot:** Control vehicles that maneuver in open air, vacuum, or three-dimensional flight space. Use it to fly ships and starfighters; use Strategy to direct the other pilots.
 - **Drive:** Control surface-bound vehicles, including landspeeders and speeder bikes that follow terrain. Use it for a city chase even if the vehicle hovers; use Pilot when free flight is the challenge.
-- **Savoir Faire:** Read formal or status-sensitive social situations and behave credibly within them. Use it at court, in an officer’s mess, or in an unfamiliar profession’s inner circles. It’s about knowing what fits, not making someone like you.
+- **Savoir Faire:** Navigate high society, military culture, and other formal social settings. Know who matters, how to approach them, whom to ask for a favor, and what behavior fits your rank or role. It helps you get the meeting; Charm changes the person’s mind, and Bureaucracy handles the paperwork.
 
 ## Focus and Tricks
 
