@@ -1,0 +1,103 @@
+title: Force Factions
+type: text/markdown
+wiki-audience: player
+tags: Rules
+
+# Force Factions
+
+First-pass design for the in-person Star Wars Storyteller game. The axes organize rival approaches, not a universal morality meter or a rule that members of opposed factions must be enemies.
+
+- Jedi ↔ Sith
+- Luka Sene ↔ Guardians of the Whills
+- Dathomiri Witchcraft ↔ Tundian Sorcery
+- Jal Shey ↔ Mecrosa Order
+
+A faction is a Force-user **type** for design purposes. Each has five proposed **Talents**, each governing five existing [Storyteller Skills](#Storyteller%20Skills). Talents are focus options, not five automatic grants. They describe what the character is competent at; they do not grant sensitivity, set the scale of every effect, or authorize a Force Trick on their own. Skill overlap between Talents is intentional.
+
+## How to read the axes
+
+The Jedi/Sith contrast is about how to live with power. Luka Sene and the Guardians contrast analytical observation with devotional practice. Dathomiri and Tundian traditions contrast received rites rooted in community with deliberate testing of esoteric limits. Jal Shey and Mecrosa contrast reproducible teaching with controlled transmission through lineage and patronage. None of these contrasts requires importing the GURPS implementation’s Marks, reserves, or mechanical opposition.
+
+## Jedi
+
+Protect others while deciding how duty, mercy, and trust in the Living Force should guide action. The Jedi Code, Jedi Order, and Living Force are schools inside this faction.
+
+- **Guardian:** Melee, Athletics, Sensitivity, Resilience, Integrity.
+- **Consular:** Charm, Savoir Faire, Integrity, Linguistics, Mysteries.
+- **Sentinel:** Investigation, Sensitivity, Security, Stealth, Melee.
+- **Wayseeker:** Survival, Pilot, Sensitivity, Mysteries, Athletics.
+- **Healer:** Medicine, Science, Sensitivity, Integrity, Survival.
+
+## Sith
+
+Pursue power and self-determination, with different answers to what victory is for. The Sith Code, Sith Order, and Sith Apotheosis are schools inside this faction.
+
+- **Duelist:** Melee, CQC, Athletics, Sensitivity, Charm.
+- **Inquisitor:** Investigation, Charm, Mysteries, Sensitivity, Integrity.
+- **Overlord:** Strategy, Bureaucracy, Savoir Faire, Charm, Investigation.
+- **Shadow Hand:** Security, Stealth, CQC, Throwing, Streetwise.
+- **Transfigurer:** Mysteries, Medicine, Science, Engineering, Resilience.
+
+## Luka Sene
+
+Learn to observe the Force carefully and distinguish a real signal from what the observer expected to find.
+
+- **Observer:** Sensitivity, Investigation, Science, Integrity, Mysteries.
+- **Cartographer:** Pilot, Science, Survival, Sensitivity, Investigation.
+- **Diagnostician:** Medicine, Science, Sensitivity, Investigation, Integrity.
+- **Analyst:** Science, Engineering, Investigation, Linguistics, Mysteries.
+- **Field Scholar:** Mysteries, Linguistics, Survival, Stealth, Sensitivity.
+
+## Guardians of the Whills
+
+Treat the Force as sacred. Protect sanctuaries, pilgrims, and living traditions through disciplined practice.
+
+- **Temple Sentinel:** CQC, Melee, Sensitivity, Athletics, Resilience.
+- **Pilgrim:** Survival, Integrity, Athletics, Drive, Linguistics.
+- **Cantor:** Performance, Charm, Mysteries, Linguistics, Integrity.
+- **Relic Keeper:** Mysteries, Bureaucracy, Investigation, Linguistics, Engineering.
+- **Sanctuary Healer:** Medicine, Integrity, Resilience, Survival, Savoir Faire.
+
+## Dathomiri Witchcraft
+
+Work through inherited rites, spirits, relationships, ancestry, and the character of a place.
+
+- **Ritekeeper:** Mysteries, Performance, Linguistics, Integrity, Engineering.
+- **Spirit Speaker:** Mysteries, Sensitivity, Charm, Performance, Investigation.
+- **Beast Tamer:** Survival, Sensitivity, Athletics, Medicine, Marksmanship.
+- **Clan Defender:** Strategy, Melee, Throwing, Athletics, Sensitivity.
+- **Rootworker:** Medicine, Survival, Science, Mysteries, Resilience.
+
+## Tundian Sorcery
+
+Treat received esoteric methods as hypotheses to test. Find new applications without assuming that a successful private experiment must already be repeatable or safe.
+
+- **Formula Keeper:** Mysteries, Science, Linguistics, Investigation, Engineering.
+- **Veil Weaver:** Mysteries, Performance, Stealth, Security, Sensitivity.
+- **Wardwright:** Mysteries, Engineering, Resilience, Integrity, Sensitivity.
+- **Esoteric Tutor:** Mysteries, Performance, Linguistics, Charm, Science.
+- **Boundary Tester:** Mysteries, Science, Investigation, Resilience, Integrity.
+
+## Jal Shey
+
+Study the Force, then build, teach, and document techniques that other people can reproduce.
+
+- **Artificer:** Engineering, Science, Mysteries, Investigation, Sensitivity.
+- **Experimenter:** Science, Engineering, Medicine, Investigation, Integrity.
+- **Documentarian:** Linguistics, Investigation, Performance, Bureaucracy, Science.
+- **Mentor:** Performance, Charm, Savoir Faire, Science, Integrity.
+- **Field Tester:** Engineering, Survival, Pilot, Resilience, Medicine.
+
+## Mecrosa Order
+
+Develop esoteric capacity through lineage, closed patronage, and covert political influence. This interpretation comes from the GATES adaptation, not a claim about Star Wars canon.
+
+- **House Blade:** Melee, CQC, Stealth, Sensitivity, Savoir Faire.
+- **Court Shadow:** Savoir Faire, Security, Bureaucracy, Stealth, Linguistics.
+- **Lineage Keeper:** Mysteries, Investigation, Linguistics, Integrity, Bureaucracy.
+- **Poison Savant:** Medicine, Science, Security, Investigation, Throwing.
+- **Hidden Patron:** Bureaucracy, Savoir Faire, Charm, Streetwise, Strategy.
+
+## Still open
+
+Virtue lists, starting Talent choices, changing faction, buying outside Talents, Trick permissions, and any mechanical consequences for opposition are not decided by this roster. No era or campaign premise is assumed.
