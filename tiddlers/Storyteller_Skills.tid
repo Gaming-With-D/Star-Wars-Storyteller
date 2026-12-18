@@ -11,46 +11,50 @@ Roll the Skill that matches what the character is actually doing. If several Ski
 
 ## Combat and command
 
-- **Marksman:** Hit a target with an aimed ranged weapon. Roll it to land a blaster shot; use Strategy to decide where a squad should concentrate fire.
-- **CQC:** Fight at grappling distance with your body: strikes, clinches, throws, disarms, and holds. A weapon strike uses Melee, even up close.
+- **Marksmanship:** Hit a target with an aimed ranged weapon, including ship weapons. Use Pilot to position the ship and Strategy to coordinate a squadron.
+- **CQC:** Fight at grappling distance with strikes, clinches, throws, disarms, and holds. Close-in knife techniques are a candidate extension; ordinary weapon attacks still default to Melee. Point-blank blaster techniques are not settled.
 - **Melee:** Attack or parry with a handheld weapon, including a lightsaber. Knowing how to use a weapon doesn’t grant a Force Trick.
 - **Throwing:** Put a hand-thrown object where you want it to go, from a tossed tool to a grenade. Throwing a person in a grapple is CQC; moving something with the Force is a Trick.
 - **Strategy:** Plan and direct coordinated action: deployments, ambushes, reserves, and fleet or squad tactics. It doesn’t replace the Skills that carry out the orders.
 
 ## Bearing and endurance
 
-- **Integrity:** Hold to a commitment under temptation, coercion, or social pressure. Use it when the question is whether you stand by your choice, not whether you can make others agree.
+- **Integrity:** Hold to a commitment under temptation, coercion, or pressure. It is also the Skill for mental evasion when that defense is eligible. Use Investigation to read a motive.
 - **Performance:** Move, entertain, or misdirect an audience through a deliberate performance. Use Charm for a direct personal appeal instead of a show.
-- **Charm:** Make a social attack: use persuasion to change what someone is willing to believe, agree to, or do. Savoir Faire can get you an audience, but Charm is what you roll to persuade.
-- **Resilience:** Endure pain, exhaustion, deprivation, or environmental stress. Integrity keeps you from giving in; Resilience keeps you going.
+- **Charm:** Make a social attack against one person: try to change what they believe. Use Performance to move an audience, Investigation to read a motive, and Bureaucracy to bargain over terms.
+- **Resilience:** Endure physical strain: pain, exhaustion, deprivation, and harsh conditions. It does not defend against mental influence or test whether you keep a commitment.
 - **Survival:** Find shelter, water, routes, and signs of danger outside settled infrastructure. It can reveal a safe route; Athletics gets you across a gap.
 
 ## Knowledge and practice
 
 - **Engineering:** Design, repair, modify, or safely operate the internals of machines and systems. Science tells you why a drive is failing; Engineering gets it working.
 - **Science:** Explain, measure, and test the natural or technological world. Use it to design an experiment or identify a phenomenon, not to install the solution.
-- **Investigation:** Locate evidence, reconstruct events, and test competing explanations. Sensitivity tells you something is off; Investigation works out what happened.
+- **Investigation:** Find evidence, reconstruct events, test explanations, and sense motives. Sensitivity notices sensory cues; Investigation works out what they suggest about a person or event.
 - **Medicine:** Diagnose and treat a living patient, stabilize injuries, or manage recovery. Engineering applies to a mechanical repair; a being with both kinds of injury may need both.
 - **Deep Mysteries:** Know and interpret occult lore, esoteric doctrines, rituals, symbols, artifacts, and unusual Force phenomena. Sensitivity notices the evidence; Deep Mysteries tells you what the occult evidence means. Knowing a rite doesn’t grant the power to perform it.
 
 ## Movement and subterfuge
 
-- **Athletics:** Run, climb, swim, jump, balance, or move under pressure. Use it to get clear of danger when you can physically move, not to parry a strike.
+- **Athletics:** Run, climb, swim, jump, balance, or move under pressure. It is the Skill for physical Dodge when you can evade; it does not substitute for an eligible parry.
 - **Sensitivity:** Use for all sensory rolls: spotting, hearing, smelling, touching, tasting, or otherwise perceiving a cue. Everyone can use it. A Force Trick can grant access to a supernatural sense; use Sensitivity when that sense calls for a sensory roll. Investigation reconstructs what happened from the clues you noticed.
 - **Streetwise:** Navigate the criminal underworld. Know which crews operate where, who controls a racket, and how to find a fence or hire illicit help. Use Charm if the contact needs persuading once you’ve found them.
-- **Legerdemain:** Conceal or manipulate small objects unnoticed: palming, lifting, switching, and physical sleight of hand. Stealth hides the actor; Legerdemain hides the act.
-- **Stealth:** Move or remain unnoticed by avoiding detection. It doesn’t replace Legerdemain when the person is visible but the hand movement must go unnoticed.
+- **Security:** Get past physical or electronic security, or take something without being caught: slicing, lockpicking, pickpocketing, and filching. Engineering builds or repairs the device; Security defeats its safeguards.
+- **Stealth:** Move or remain unnoticed. Stealth hides the actor; Security handles the intrusion or theft.
 
 ## Institutions and vehicles
 
-- **Bureaucracy:** Use formal procedures, records, chains of authority, and paperwork to get things done. Savoir Faire helps you deal with the people who staff an institution; Bureaucracy gets the permit issued.
+- **Bureaucracy:** Work through procedures, records, and authority, or bargain over terms. Use Charm to change a belief and Savoir Faire to know how to act in a formal setting.
 - **Linguistics:** Interpret, learn, or translate languages and unfamiliar registers. Understanding what was said is not the same as understanding why it was inappropriate.
 - **Pilot:** Control vehicles that maneuver in open air, vacuum, or three-dimensional flight space. Use it to fly ships and starfighters; use Strategy to direct the other pilots.
 - **Drive:** Control surface-bound vehicles, including landspeeders and speeder bikes that follow terrain. Use it for a city chase even if the vehicle hovers; use Pilot when free flight is the challenge.
 - **Savoir Faire:** Navigate high society, military culture, and other formal social settings. Know who matters, how to approach them, whom to ask for a favor, and what behavior fits your rank or role. It helps you get the meeting; Charm changes the person’s mind, and Bureaucracy handles the paperwork.
 
+## Defense at the table
+
+An eligible defense uses a Geard Lif defensive pool, not a free opposed roll. The first-pass Storyteller pairings are Body Avoidance + Athletics for Dodge and Mind Avoidance + Integrity for mental evasion. The Skill contributes dice to the eligible pool before conversion to static difficulty; it is not added directly to the final DV. Attack modes still determine which defenses are allowed. Investigation reads motives; it does not replace mental evasion.
+
 ## Focus and Tricks
 
-A character’s **focus** is a Talent that governs exactly five Skills. A Talent can cross the headings above. For example, a provisional Guardian could govern Melee, Athletics, Sensitivity, Resilience, and Integrity; a provisional Vanguard could govern Marksman, CQC, Athletics, Resilience, and Strategy. These illustrate the shape; they don’t establish Talent costs or starting ranks.
+A character’s **focus** is a Talent that governs exactly five Skills. A Talent can cross the headings above. For example, a provisional Guardian could govern Melee, Athletics, Sensitivity, Resilience, and Integrity; a provisional Vanguard could govern Marksmanship, CQC, Athletics, Resilience, and Strategy. These illustrate the shape; they don’t establish Talent costs or starting ranks.
 
 A Skill helps resolve an action; it does not grant permission to attempt a supernatural effect. **Simple Tricks** are trained techniques, and **Force Tricks** require Force access and their own prerequisites. Both spend **Focus**, the fast-recovering Mind resource. **Faith** is a separate, slow-recovering Mind resource; its uses are not settled here.
