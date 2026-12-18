@@ -1,6 +1,6 @@
 # Star Wars Storyteller
 
-A Star Wars tabletop campaign using Exalted rules. The wiki is a TiddlyWiki built from version-controlled `.tid` files.
+A Star Wars tabletop game built on Geard Lif, designed for in-person play. The wiki is a TiddlyWiki built from version-controlled `.tid` files.
 
 - Mark player tiddlers `wiki-audience: player`; only these and public wiki-system configuration are included on Pages (site root and `/player/`).
 - `bash scripts/build-wiki.sh player` builds `static/player/index.html`.
@@ -10,3 +10,5 @@ A Star Wars tabletop campaign using Exalted rules. The wiki is a TiddlyWiki buil
 **The public repository is not access control.** Do not commit GM secrets, unpublished campaign materials, or private notes. Keep actual GM tiddlers in a private working copy or private repository; system tiddlers (`$:/`) are wiki configuration and must be public-safe. Pages never publishes a GM HTML build.
 
 GitHub Pages must use **GitHub Actions** as its source. After main changes, the deployment workflow independently verifies the wiki and publishes only the player HTML.
+
+Start with the [Storyteller Skills draft](tiddlers/Storyteller_Skills.tid).
