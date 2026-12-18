@@ -1,0 +1,56 @@
+title: Storyteller Skills
+type: text/markdown
+wiki-audience: player
+tags: Rules
+
+# Storyteller Skills
+
+This is the first-pass skill list for Star Wars Storyteller, an in-person game built on Geard Lif. The headings are a reading aid, not character classes or Talent boundaries.
+
+Roll the Skill that matches what the character is actually doing. If several Skills seem plausible, ask what would go wrong: missing the shot, misreading the room, losing control of the vehicle, or something else? Don’t roll twice for the same uncertainty.
+
+## Combat and command
+
+- **Marksman:** Hit a target with an aimed ranged weapon. Roll it to land a blaster shot; use Strategy to decide where a squad should concentrate fire.
+- **CQC:** Fight at grappling distance with your body: strikes, clinches, throws, disarms, and holds. A weapon strike uses Melee, even up close.
+- **Melee:** Attack or parry with a handheld weapon, including a lightsaber. Knowing how to use a weapon doesn’t grant a Force Trick.
+- **Throwing:** Put a hand-thrown object where you want it to go, from a tossed tool to a grenade. Throwing a person in a grapple is CQC; moving something with the Force is a Trick.
+- **Strategy:** Plan and direct coordinated action: deployments, ambushes, reserves, and fleet or squad tactics. It doesn’t replace the Skills that carry out the orders.
+
+## Bearing and endurance
+
+- **Integrity:** Hold to a commitment under temptation, coercion, or social pressure. Use it when the question is whether you stand by your choice, not whether you can make others agree.
+- **Performance:** Move, entertain, or misdirect an audience through a deliberate performance. Use Charm for a direct personal appeal instead of a show.
+- **Charm:** Build rapport or persuade a particular person through conversation. Savoir Faire helps you make the approach without a social misstep; Charm helps you win them over.
+- **Resilience:** Endure pain, exhaustion, deprivation, or environmental stress. Integrity keeps you from giving in; Resilience keeps you going.
+- **Survival:** Find shelter, water, routes, and signs of danger outside settled infrastructure. It can reveal a safe route; Athletics gets you across a gap.
+
+## Knowledge and practice
+
+- **Engineering:** Design, repair, modify, or safely operate the internals of machines and systems. Science tells you why a drive is failing; Engineering gets it working.
+- **Science:** Explain, measure, and test the natural or technological world. Use it to design an experiment or identify a phenomenon, not to install the solution.
+- **Investigation:** Locate evidence, reconstruct events, and test competing explanations. Sensitivity tells you something is off; Investigation works out what happened.
+- **Medicine:** Diagnose and treat a living patient, stabilize injuries, or manage recovery. Engineering applies to a mechanical repair; a being with both kinds of injury may need both.
+- **Deep Mysteries:** Recognize or interpret esoteric doctrines, symbols, rites, artifacts, and unusual Force phenomena. Knowing what a rite means does not grant the power to perform it.
+
+## Movement and subterfuge
+
+- **Athletics:** Run, climb, swim, jump, balance, or move under pressure. Use it to get clear of danger when you can physically move, not to parry a strike.
+- **Sensitivity:** Notice immediate cues and subtle changes in your surroundings: a hidden observer, a shift in someone’s tone, or a danger you can perceive. Everyone can use it; supernatural perception requires Force access and the appropriate Trick.
+- **Streetwise:** Navigate informal networks, black markets, and local street norms. Use it to find a fence or read a neighborhood’s unwritten rules, not to win a specific contact’s trust.
+- **Legerdemain:** Conceal or manipulate small objects unnoticed: palming, lifting, switching, and physical sleight of hand. Stealth hides the actor; Legerdemain hides the act.
+- **Stealth:** Move or remain unnoticed by avoiding detection. It doesn’t replace Legerdemain when the person is visible but the hand movement must go unnoticed.
+
+## Institutions and vehicles
+
+- **Bureaucracy:** Use formal procedures, records, chains of authority, and paperwork to get things done. Savoir Faire helps you deal with the people who staff an institution; Bureaucracy gets the permit issued.
+- **Linguistics:** Interpret, learn, or translate languages and unfamiliar registers. Understanding what was said is not the same as understanding why it was inappropriate.
+- **Pilot:** Control vehicles that maneuver in open air, vacuum, or three-dimensional flight space. Use it to fly ships and starfighters; use Strategy to direct the other pilots.
+- **Drive:** Control surface-bound vehicles, including landspeeders and speeder bikes that follow terrain. Use it for a city chase even if the vehicle hovers; use Pilot when free flight is the challenge.
+- **Savoir Faire:** Read formal or status-sensitive social situations and behave credibly within them. Use it at court, in an officer’s mess, or in an unfamiliar profession’s inner circles. It’s about knowing what fits, not making someone like you.
+
+## Focus and Tricks
+
+A character’s **focus** is a Talent that governs exactly five Skills. A Talent can cross the headings above. For example, a provisional Guardian could govern Melee, Athletics, Sensitivity, Resilience, and Integrity; a provisional Vanguard could govern Marksman, CQC, Athletics, Resilience, and Strategy. These illustrate the shape; they don’t establish Talent costs or starting ranks.
+
+A Skill helps resolve an action; it does not grant permission to attempt a supernatural effect. **Simple Tricks** are trained techniques, and **Force Tricks** require Force access and their own prerequisites. Both spend **Focus**, the fast-recovering Mind resource. **Faith** is a separate, slow-recovering Mind resource; its uses are not settled here.
