@@ -1,0 +1,32 @@
+{
+  "description": "Star Wars Storyteller tabletop wiki",
+  "plugins": [
+    "tiddlywiki/markdown"
+  ],
+  "themes": [
+    "tiddlywiki/vanilla",
+    "tiddlywiki/snowwhite"
+  ],
+  "build": {
+    "player": [
+      "--output",
+      "static/player",
+      "--deletetiddlers",
+      "[!prefix[$:/]!field:wiki-audience[player]]",
+      "--render",
+      "$:/core/save/all",
+      "index.html",
+      "text/plain"
+    ],
+    "gm": [
+      "--output",
+      "static/gm",
+      "--deletetiddlers",
+      "[!prefix[$:/]!field:wiki-audience[player]!field:wiki-audience[gm]]",
+      "--render",
+      "$:/core/save/all",
+      "index.html",
+      "text/plain"
+    ]
+  }
+}
