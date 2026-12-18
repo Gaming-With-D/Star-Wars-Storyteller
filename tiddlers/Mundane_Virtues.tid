@@ -1,0 +1,32 @@
+title: Mundane Virtues
+type: text/markdown
+wiki-audience: player
+tags: Rules
+
+# Mundane Virtues
+
+Working roster of codes that do not require Force sensitivity. These are not character classes, species requirements, or permission to use Force Tricks. This is a design draft; inclusion does not settle who Channels or how Channeling works for a mundane set.
+
+| Set | Starting point | Status |
+| --- | --- | --- |
+| **Scoundrel** | Greed, Desire, Ego, Vanity. Take the deal, cultivate useful people, rise to the dare, and look good doing it. | Adaptation candidate |
+| **Royal** | Beneficence, Largess, Incredulity, Bearing. Care for your subjects, give as befits your station, stand your ground, and behave in a way that reflects well on the office. | Adaptation candidate |
+| **Dragon** | Passion, Humility, Fury, Vigilance. A boss's code: pursue greatness, honor patronage, remember there's always a bigger fish, and stay ready for rivals. | Adaptation candidate; not a species |
+| **Droid** | Imperative, Obedience, Reward, Conformity. What happens when a droid's purpose and programming pull against relationships it formed on its own? | Adaptation candidate |
+| **Bushido** | Joy, Courtesy, Pragmatism, Fidelity. A retainer's martial code that pairs service and restraint with a duty to bring joy into the world. | Adaptation candidate; separate from Mandalorian |
+| **Mandalorian** | Kinship, Legacy, Resolve, Creed. A new set drawn from screen portrayals, not a Bushido adaptation. | First-pass design below |
+
+## Mandalorian
+
+This is a playable interpretation, not a claim that every Mandalorian follows one code. At character creation, name the people you count as your own, one inheritance you carry forward, and one concrete vow you have sworn. These can change through play. Foundlings and adopted family count; blood alone is not the test. A helmet vow is a practice of the Children of the Watch, not a universal requirement.
+
+| Virtue | Vice resisted | Required | Forbidden | Resonant |
+| --- | --- | --- | --- | --- |
+| **Kinship** | Callousness | Make a credible effort to aid a foundling or someone under your clan's protection when they face serious danger and you can help. | Knowingly sell out someone under your protection for convenience, credits, or standing. | Required acts of protection, plus fostering, teaching, or bringing estranged kin back into the fold. |
+| **Legacy** | Despair | Take a practical opportunity to pass on or preserve a threatened practice, story, craft, or place that your people still value. | Destroy or sell out the last means to carry that inheritance forward merely because you think your people have no future. | Required acts of preservation, plus recovering, repairing, adapting, or teaching an inheritance so it can live on. |
+| **Resolve** | Fear | Stand your ground or go back into danger when you are the only one in a position to protect others from an immediate threat and you have a credible way to help. | Abandon an agreed defense solely to save yourself while others are still relying on it. | Required acts of courage, plus holding a line, making a dangerous rescue, or carrying out a disciplined withdrawal that keeps your charges safe. |
+| **Creed** | Temptation | Honor a concrete obligation of your sworn Way when it applies, even at a cost. | Set aside a specific vow you freely swore merely for profit, status, or convenience. | Required observances, plus preparing for an obligation, carrying out a rite, or making amends through a practice your community recognizes. |
+
+**Table test:** An injured foundling can't breathe. The only way to administer emergency aid is to remove your helmet in front of a living witness. For a character sworn to keep it on, Kinship and the helmet vow can pull in opposite directions. For another Mandalorian, it may just be a rescue. Serious clashes are intentional, not a reason to universalize any one clan's rules.
+
+**Screen references:** [The history of the Mandalorians](https://www.starwars.com/news/mandalorian-history) distinguishes the Watch from other clans; [The Foundling](https://www.starwars.com/news/the-mandalorian-chapter-20-the-foundling-highlights) depicts Bo-Katan leading a rescue; [Mandalorian Armor](https://www.starwars.com/news/star-wars-inside-intel-mandalorian-armor) shows how inherited armor can be reforged without erasing its history; [The Return](https://www.starwars.com/news/the-mandalorian-chapter-24-the-return-highlights) depicts clans working together even at the cost of the Darksaber.
