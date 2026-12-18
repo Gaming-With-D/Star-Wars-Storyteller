@@ -1,0 +1,34 @@
+title: Virtue Playtest Rules
+type: text/markdown
+wiki-audience: player
+tags: Rules
+
+# Virtue Playtest Rules
+
+Working playtest draft. These sheets turn the Virtue sketches into adjudicable triggers; none of the proposed names or trigger boundaries are final.
+
+## A code is not an order
+
+Order, personal code, and Force sensitivity are separate. Order or faction describes whom you belong to, serve, or learn from; the Virtue set describes what you believe. A Jedi could follow Ashla, Light, Scholarly, Duty to the Role, or another fitting code. Being trained by an order does not assign its most common set. No Virtue set grants Force Tricks or is required for membership by this subsystem. An institution may still impose an oath or sanction; those are not automatically a character's convictions. A character may take no set. Changing a code in play is possible in principle; timing and how ratings carry over are still open.
+
+## Four hooks
+
+A set has one Virtue answering each of Callousness, Despair, Fear, and Temptation. That mapping describes how this code resists the Vice, sometimes narrowly or for selfish reasons; it is not a moral endorsement. Each row specifies a Vice, Required, Forbidden, and Resonant conduct. Apply the stated circumstances, including whether there is a real opportunity and a feasible response; a vague resemblance is not a trigger.
+
+- At rating 3+, a character must fail a Virtue roll to pass up an applicable Required act or take an applicable Forbidden act. A successful roll holds them to that Virtue. Below 3 there is no compulsory conduct from it.
+- Required conduct is always Resonant; every row also lists Resonant options that are not Required. Forbidden conduct never resonates with that same Virtue. If the same conduct is Forbidden by one Virtue and Required or Resonant for another, that cross-Virtue tension may stand.
+- When two active Virtues impose contradictory demands on the same choice, roll both and follow the winner. A tie freezes the character on that choice. If the implementation offers suppression, the player can suppress one or both under its rules. This draft does not establish a Star Wars suppression cost or procedure.
+- On a Resonant action, only a Force-sensitive character at the Terrestrial or Celestial rung can choose to Channel. They add their Virtue rating in dice and take a Focus Hazard. This works with any set. It neither grants a Force Trick nor makes an impossible action possible. A Required action never requires Channeling. Hazard size and exact roll adjudication remain open.
+
+## Sheets
+
+- [Force Traditions](#Virtue%20Playtest%3A%20Force%20Traditions): Ashla, Bogen, Potentia, Loar, Grey, Dathomiri, Jal Shey, Mecrosa.
+- [Mundane and Civic Codes](#Virtue%20Playtest%3A%20Mundane%20and%20Civic%20Codes): Scoundrel, Royal, Dragon, Droid, Bushido, Mandalorian, Duty to the Role, Agnostic Democratism, Authoritarian Externalization, Imperial Order.
+- [Additional Codes](#Virtue%20Playtest%3A%20Additional%20Codes): Tribalistic Pragmatism, Illuminated, Light, Scholarly, Heretical, and optional Gremlin and Abyssal proposals. Abyssal uses new hooks rather than pretending that the original Urges resist the Vices they embody. Yuuzhan Vong are out of scope.
+
+## First tests
+
+- **The disputed order:** A lord commands a retainer to announce a judgment the retainer believes wrong. Bushido can require frank private advice and then execution of a binding order. An Externalizer treats the authorized judgment as morally decisive. Duty to the Role demands remonstrance when an office fails its duty. An Imperial Order hardliner may oppose a superior for failing the regime, not for failing the people.
+- **An informed decision you hate:** A Satine-like leader loses a fair decision about entering a war. Agnostic Democratism permits continued dissent and personal pacifism; it does not permit overriding the result simply because they lost.
+- **The institution versus the people:** A Thrawn-like officer can serve an institution without treating its orders as final. Tribalistic Pragmatism asks whom the institution would knowingly put in danger and whether those are the people the officer has sworn to protect.
+- **A useful dissenter:** An Illuminated organizer weighing a real cost to the cause is not bound to seek consent in the same way an Agnostic Democrat is. Check whether the sheet distinguishes accepting a necessary loss from wasting people for convenience.
